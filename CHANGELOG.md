@@ -2,6 +2,18 @@
 
 All notable changes to this project are documented in this file.
 
+## v0.2.5
+
+### [0.2.5](https://github.com/wenisch-tech/cert-manager-webhook-allinkl/compare/v0.2.4...v0.2.5) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update kubernetes monorepo to v0.37.4 ([ed99527](https://github.com/wenisch-tech/cert-manager-webhook-allinkl/commit/ed995277686cf3df42eeb6f18122c5f087a71a8e))
+
+
+
+
 ## v0.2.4
 
 ### [0.2.4](https://github.com/wenisch-tech/cert-manager-webhook-allinkl/compare/v0.2.3...v0.2.4) (2026-10-24)
