@@ -2,6 +2,18 @@
 
 All notable changes to this project are documented in this file.
 
+## v0.2.6
+
+### [0.2.6](https://github.com/wenisch-tech/cert-manager-webhook-allinkl/compare/v0.2.5...v0.2.6) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update non-major dependencies ([62cdf38](https://github.com/wenisch-tech/cert-manager-webhook-allinkl/commit/62cdf380d88b2b7d22a3aa882a75fcf20a1e8489))
+
+
+
+
 ## v0.2.5
 
 ### [0.2.5](https://github.com/wenisch-tech/cert-manager-webhook-allinkl/compare/v0.2.4...v0.2.5) (2026-12-11)
